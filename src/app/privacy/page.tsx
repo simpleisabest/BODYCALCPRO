@@ -3,7 +3,7 @@ import { ProsePage } from "@/components/prose-page";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Privacy",
+  title: "Privacy — what this site stores",
   description:
     "BodyCalcPro does not collect the numbers you enter. How the site handles hosting logs, the theme setting, ads and affiliate cookies.",
   alternates: { canonical: "/privacy/" },

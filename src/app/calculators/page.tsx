@@ -26,7 +26,7 @@ const faqs = [
 ];
 
 export const metadata = {
-  title: "All calculators",
+  title: "All 50 health calculators",
   description:
     "Browse all 50 BodyCalcPro calculators: TDEE, BMR, macros, body fat, BMI, fasting windows, keto macros, sleep cycles, caffeine cutoff, A1C, heart-rate zones and more.",
   alternates: { canonical: "/calculators/" },

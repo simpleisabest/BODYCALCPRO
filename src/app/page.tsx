@@ -15,7 +15,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "50 free health calculators that show the math",
   description:
-    "Calories, body fat, BMI, fasting windows, keto macros, sleep cycles, hydration, heart-rate zones and blood sugar. Instant results, formulas shown, nothing stored.",
+    "Calories, body fat, BMI, fasting, keto macros, sleep cycles, hydration and blood sugar. Instant results, formulas shown, nothing stored.",
   alternates: { canonical: "/" },
 };
 

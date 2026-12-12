@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = categories.find((c) => c.id === slug)!;
   return {
     title: `${cat.name} calculators`,
-    description: `${cat.blurb} Ten free ${cat.name.toLowerCase()} calculators with instant results and the formula shown.`,
+    description: `Ten free ${cat.name.toLowerCase()} calculators with instant results and the formula shown. ${cat.blurb}`.slice(0, 158),
     alternates: { canonical: `/categories/${cat.id}/` },
   };
 }

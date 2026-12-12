@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const calc = getCalc(slug);
   if (!calc) return {};
   return {
-    title: calc.name,
+    title: `${calc.name} — free & instant`,
     description: calc.summary,
     keywords: calc.keywords,
     alternates: { canonical: `/calculators/${calc.slug}/` },
