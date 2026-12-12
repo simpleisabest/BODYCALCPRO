@@ -119,7 +119,7 @@ def build_og() -> None:
 
     # Right-side chips
     chips = ["Free", "No sign-up", "Works offline"]
-    cy = 470
+    cy = 432
     for i, label in enumerate(chips):
         w = draw.textlength(label, font=font(FONT_BOLD, 21)) + 34
         x = 1130 - w
@@ -130,7 +130,6 @@ def build_og() -> None:
     # Footer
     draw.line((72, 596, 1128, 596), fill=LINE, width=2)
     draw.text((72, 604), "bodycalcpro.com", font=font(SANS_BOLD, 20), fill=MUTED)
-    draw.text((1000, 604), "Free · instant", font=font(SANS, 19), fill=MUTED)
 
     save(img, "og.png")
 
