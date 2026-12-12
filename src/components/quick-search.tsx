@@ -22,7 +22,7 @@ export function QuickSearch({ items }: { items: IndexItem[] }) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search: tdee, keto, sleep, a1c…"
+          placeholder="Search calculators…"
           aria-label="Search calculators"
           className="input !h-[54px] !rounded-2xl pl-11 pr-4 text-[0.95rem] shadow-[var(--shadow-card)]"
         />
