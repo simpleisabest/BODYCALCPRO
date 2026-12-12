@@ -1,0 +1,31 @@
+{
+  "name": "bodycalcpro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BodyCalcPro — 50 free health, diet, sleep and blood-sugar calculators that run in your browser.",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "preview": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "assets": "python3 scripts/make-images.py"
+  },
+  "dependencies": {
+    "lucide-react": "^1.80.0",
+    "next": "16.4.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
