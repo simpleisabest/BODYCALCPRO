@@ -10,7 +10,7 @@ const themeScript = `
 (function(){
   try {
     var saved = localStorage.getItem('bcp-theme');
-    var dark = saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var dark = saved === 'dark';
     document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
   } catch (e) {
     document.documentElement.setAttribute('data-theme', 'light');
@@ -90,6 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-theme="light" suppressHydrationWarning>
       <head>
+        <script async src="https://stats.bizaito.com/t.js" data-site="p-bodycalcpro" />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <script
@@ -133,6 +134,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <SiteFooter />
         <ServiceWorkerRegistrar />
+        <script src="https://autoaction.site/dolphiny.js" data-site="bodycalcpro.com" data-theme="auto" defer />
       </body>
     </html>
   );

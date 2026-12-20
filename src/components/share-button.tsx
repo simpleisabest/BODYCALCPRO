@@ -81,6 +81,8 @@ export function ShareButton() {
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
         aria-expanded={open}
+        aria-label={`Share ${site.name}`}
+        data-share=""
         className="inline-flex h-10 shrink-0 items-center justify-center gap-1.5 rounded-full border border-line bg-card px-3 text-[0.82rem] font-bold text-ink transition-colors hover:border-brand-line hover:bg-brand-soft hover:text-brand-ink sm:px-3.5"
       >
         <Share2 className="h-[17px] w-[17px]" aria-hidden="true" />

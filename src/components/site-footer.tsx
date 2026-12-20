@@ -12,6 +12,7 @@ const popular = [
 ];
 
 const siteLinks = [
+  { href: "/blog/", label: "Journal" },
   { href: "/about/", label: "About & editorial standards" },
   { href: "/contact/", label: "Contact" },
   { href: "/privacy/", label: "Privacy" },

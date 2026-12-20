@@ -10,6 +10,7 @@ import { ThemeToggle } from "./theme-toggle";
 
 const links = [
   { href: "/calculators/", label: "All calculators" },
+  { href: "/blog/", label: "Journal" },
   { href: "/categories/sleep-recovery/", label: "Sleep" },
   { href: "/about/", label: "About" },
 ];
