@@ -10,7 +10,10 @@ import { JsonLd } from "@/components/json-ld";
 import { CalcIcon } from "@/components/icons";
 import { indexCategories, indexItems } from "@/lib/calc/index-data";
 import { calculators, calcCount, categories, getCalc } from "@/lib/calc/registry";
+import { postPath as journalPath, sortedPosts } from "@/lib/blog";
 import { site } from "@/lib/site";
+
+const journalPicks = sortedPosts.slice(0, 3);
 
 export const metadata: Metadata = {
   title: "50 free health calculators that show the math",
@@ -236,6 +239,43 @@ export default function HomePage() {
               <p className="mt-1 text-[0.82rem] leading-relaxed text-body">{f.body}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-surface/60">
+        <div className="wrap py-10 sm:py-12" aria-labelledby="journal">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="eyebrow">Journal</p>
+              <h2 id="journal" className="mt-1 text-[1.45rem] font-extrabold tracking-[-0.03em] text-ink sm:text-[1.7rem]">
+                The arithmetic behind the answer
+              </h2>
+              <p className="mt-1 max-w-[62ch] text-[0.86rem] leading-relaxed text-body">
+                Guides that print the equation, the assumptions and the calculator — so a result can be checked rather
+                than trusted.
+              </p>
+            </div>
+            <Link href="/blog/" className="inline-flex items-center gap-1 text-[0.86rem] font-bold text-brand-ink">
+              All guides
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="mt-4 grid gap-3 sm:grid-cols-3">
+            {journalPicks.map((post) => (
+              <Link
+                key={post.slug}
+                href={journalPath(post.slug)}
+                className="group card flex flex-col p-4 transition-colors hover:border-brand-line"
+              >
+                <p className="text-[0.66rem] font-bold uppercase tracking-[0.1em] text-brand-ink">{post.category}</p>
+                <h3 className="mt-1 text-[0.98rem] font-extrabold leading-snug text-ink group-hover:text-brand-ink">
+                  {post.title}
+                </h3>
+                <p className="mt-1 line-clamp-3 text-[0.82rem] leading-relaxed text-body">{post.description}</p>
+                <span className="mt-auto pt-2 text-[0.76rem] font-semibold text-muted">{post.readingMinutes} min read</span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
